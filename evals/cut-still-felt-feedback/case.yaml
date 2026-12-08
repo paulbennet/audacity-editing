@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: cut-still-felt-feedback
+expected_outcome: |
+  Maps beats/drums/vocals around both cut points with analyze.py beatmap; explains the fill/break structure; offers transition options (break with fade+pause keeping bar count, sustain-then-join on a downbeat, other bar-aligned points) as preview clips with a recommendation; rebuilds the chosen one in Audacity as a new version and moves old exports to _superseded.
